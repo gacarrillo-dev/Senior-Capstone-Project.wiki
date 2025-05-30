@@ -17,7 +17,7 @@
 - [Week 6 – Activity Diagrams](Week-6)
 - [Week 7 – Class Diagram + Builder Pattern](Week-7)
 - [Week 8 – Heuristic Evaluation](Week-8)
-
+- [Week 9 – Final Gantt Chart](Week-9)
 ---
 
 ## 📂 Deliverables
