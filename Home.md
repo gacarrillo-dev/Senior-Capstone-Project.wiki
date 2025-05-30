@@ -27,7 +27,7 @@
 - [Activity Diagrams](Activity-Diagrams)
 - [Class Diagram](Class-Diagram)
 - [Heuristic Evaluation](Heuristic-Evaluation)
-- [Gantt Chart](Gantt-Chart)
+- [Gantt Chart](https://github.com/users/gacarrillo-dev/projects/2/views/1)
 
 ---
 
