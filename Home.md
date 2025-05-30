@@ -21,6 +21,7 @@
 ---
 
 ## 📂 Deliverables
+- [Project Proposal](Project-Proposal)
 - [Use Case Diagram](Use-Case-Diagram)
 - [Wireframes & Figma Prototype](Figma-Prototype)
 - [ERD](ERD)
