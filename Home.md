@@ -23,7 +23,7 @@
 ## 📂 Deliverables
 - [Project Proposal](Project-Proposal)
 - [Use Case Diagram](Use-Case-Diagram)
-- [Wireframes & Figma Prototype](Figma-Prototype)
+- [Wireframes & Figma Prototype](https://www.figma.com/proto/pA226AWIHalIyqsugETGsH/Senior-Capstone-Project-Prototype?node-id=0-1&t=ybpnnsmfIoyPefGC-1)
 - [ERD](ERD)
 - [Activity Diagrams](Activity-Diagrams)
 - [Class Diagram](Class-Diagram)
