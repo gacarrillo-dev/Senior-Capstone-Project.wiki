@@ -1,4 +1,4 @@
-# 🧾 Senior Capstone Project Wiki
+# Senior Capstone Project Wiki
 
 ## 📘 Overview
 **Project Name:** iCount 
